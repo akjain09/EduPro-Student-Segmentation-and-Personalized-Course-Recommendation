@@ -1,4 +1,9 @@
-# 🎓 EduPro-Student-Segmentation-and-Personalized-Course-Recommendation
+Student Segmentation and Personalized Course Recommendation System – EduPro
+Data Analytics Internship Project | Unified Mentor
+Project Title: Student Segmentation and Personalized Course Recommendation System for EduPro Internship Organization: Unified Mentor
+Project Domain: Data Analytics & Machine Learning
+Project Type: Internship Research Project
+Developed By: Amit Kumar Jain
 
 <p align="center">
   <b>AI-powered Personalized Learning Analytics and Recommendation Dashboard</b>
